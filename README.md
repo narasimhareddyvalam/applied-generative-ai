@@ -1,4 +1,4 @@
-# Generative AI Labs
+# Applied Generative AI
 
 Machine learning and generative AI labs in Python: classic supervised and unsupervised learning,
 a variational autoencoder that draws handwritten digits, an AI trip-planning web app, and an
@@ -15,7 +15,7 @@ evaluation of where a retrieval-augmented generation (RAG) system goes wrong.
 ## Structure
 
 ```
-genai-labs/
+applied-generative-ai/
 ├── lab03-classification-and-clustering/
 │   ├── README.md
 │   ├── requirements.txt
