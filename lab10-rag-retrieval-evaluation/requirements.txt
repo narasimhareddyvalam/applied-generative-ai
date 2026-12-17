@@ -1,0 +1,6 @@
+sentence-transformers
+openai
+transformers
+numpy
+pandas
+matplotlib

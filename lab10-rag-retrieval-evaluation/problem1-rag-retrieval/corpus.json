@@ -1,0 +1,222 @@
+{
+  "_note": "SYNTHETIC document set written for CSYE 7380 coursework. These passages imitate the style of airline maintenance rules but are simplified and made up. They are not real aviation data and must not be used for any real purpose.",
+  "_structure": "Each entry has an id, a system, a rule number, and the rule text. Several systems have more than one rule. Some of those rules are about the same topic but say different things.",
+  "passages": [
+    {
+      "id": "P01",
+      "system": "Landing Gear Sensor",
+      "ref": "Rule 32-31-01",
+      "text": "Landing gear position sensor. One sensor may be broken if the crew checks the gear is locked down another way before every flight. The aircraft may keep flying for up to 10 days."
+    },
+    {
+      "id": "P02",
+      "system": "Landing Gear Sensor",
+      "ref": "Rule 32-31-02",
+      "text": "Landing gear position sensor. This may not be deferred if the backup gear release system is also broken. If both are broken, the aircraft must be fixed before it flies again."
+    },
+    {
+      "id": "P03",
+      "system": "Landing Gear Sensor",
+      "ref": "Manual 32-31-04",
+      "text": "How to replace the landing gear position sensor. Release the hydraulic pressure and put the aircraft on jacks before you disconnect the sensor cable."
+    },
+    {
+      "id": "P04",
+      "system": "Anti-Skid Brakes",
+      "ref": "Rule 32-42-01",
+      "text": "Anti-skid braking system. May be broken if the aircraft only uses dry runways and the crew allows extra landing distance. The aircraft may keep flying for up to 3 days."
+    },
+    {
+      "id": "P05",
+      "system": "Anti-Skid Brakes",
+      "ref": "Rule 32-42-02",
+      "text": "Anti-skid braking system. May not be deferred if the aircraft is going to an airport where the runway is wet or icy."
+    },
+    {
+      "id": "P06",
+      "system": "Cabin Pressure Control",
+      "ref": "Rule 21-31-01",
+      "text": "Cabin pressure controller. One of the two channels may be broken if the other one works and the crew tests manual control before the flight. The aircraft may keep flying for up to 10 days."
+    },
+    {
+      "id": "P07",
+      "system": "Cabin Pressure Control",
+      "ref": "Rule 21-31-02",
+      "text": "Cabin pressure controller. If both channels are broken, the aircraft may not fly. At least one channel must be working."
+    },
+    {
+      "id": "P08",
+      "system": "Weather Radar",
+      "ref": "Rule 34-41-01",
+      "text": "Weather radar. May be broken if the aircraft stays away from areas where thunderstorms are forecast and the duty manager approves the flight. The aircraft may keep flying for up to 10 days."
+    },
+    {
+      "id": "P09",
+      "system": "Weather Radar",
+      "ref": "Rule 34-41-02",
+      "text": "Weather radar. May not be deferred for flights at night to airports that have no radar service."
+    },
+    {
+      "id": "P10",
+      "system": "Cargo Smoke Detectors",
+      "ref": "Rule 26-16-01",
+      "text": "Cargo hold smoke detector. One detector may be broken if no cargo is carried in that hold and a warning label is put on the door. The aircraft may keep flying for up to 3 days."
+    },
+    {
+      "id": "P11",
+      "system": "Cargo Smoke Detectors",
+      "ref": "Rule 26-16-02",
+      "text": "Cargo hold smoke detector. If both detectors in the same hold are broken, the aircraft may not fly until it is fixed."
+    },
+    {
+      "id": "P12",
+      "system": "Backup Power Unit",
+      "ref": "Rule 49-11-01",
+      "text": "Backup power unit. May be broken if ground air and ground power are available at every airport the aircraft flies to. The aircraft may keep flying for up to 10 days."
+    },
+    {
+      "id": "P13",
+      "system": "Backup Power Unit",
+      "ref": "Rule 49-11-02",
+      "text": "Backup power unit. May be broken for up to 3 days only, if the aircraft is flying long distances over water."
+    },
+    {
+      "id": "P14",
+      "system": "Windshield Wipers",
+      "ref": "Rule 30-42-01",
+      "text": "Captain side windshield wiper. May be broken if the aircraft does not fly in rain and the rain repellent system works. The aircraft may keep flying for up to 10 days."
+    },
+    {
+      "id": "P15",
+      "system": "Windshield Wipers",
+      "ref": "Rule 30-42-02",
+      "text": "First officer side windshield wiper. May be broken with no extra restrictions. The aircraft may keep flying for up to 30 days."
+    },
+    {
+      "id": "P16",
+      "system": "Cabin Announcement System",
+      "ref": "Rule 23-31-01",
+      "text": "Cabin announcement system. May be broken if there are enough cabin crew to make announcements by voice in every part of the cabin. The aircraft may keep flying for up to 3 days."
+    },
+    {
+      "id": "P17",
+      "system": "Cabin Announcement System",
+      "ref": "Rule 23-31-02",
+      "text": "Cabin announcement system. May not be deferred on aircraft with more than 120 passenger seats."
+    },
+    {
+      "id": "P18",
+      "system": "Flight Data Recorder",
+      "ref": "Rule 31-31-01",
+      "text": "Flight data recorder. May be broken if the cockpit voice recorder works and the fault is written in the aircraft log. The aircraft may keep flying for up to 3 days."
+    },
+    {
+      "id": "P19",
+      "system": "Flight Data Recorder",
+      "ref": "Rule 31-31-02",
+      "text": "Flight data recorder. May not be deferred if the cockpit voice recorder is also broken."
+    },
+    {
+      "id": "P20",
+      "system": "Air Conditioning",
+      "ref": "Rule 21-51-01",
+      "text": "Air conditioning unit. One unit may be broken if the other one works and the aircraft does not fly above 25,000 feet. The aircraft may keep flying for up to 10 days."
+    },
+    {
+      "id": "P21",
+      "system": "Air Conditioning",
+      "ref": "Rule 21-51-02",
+      "text": "Air conditioning unit. One unit may be broken if the other one works and the aircraft does not fly above 31,000 feet. The aircraft may keep flying for up to 3 days."
+    },
+    {
+      "id": "P22",
+      "system": "Engine De-Icing",
+      "ref": "Rule 30-21-01",
+      "text": "Engine de-icing system. May be broken if the aircraft stays away from icing conditions. The aircraft may keep flying for up to 3 days."
+    },
+    {
+      "id": "P23",
+      "system": "Engine De-Icing",
+      "ref": "Rule 30-21-02",
+      "text": "Engine de-icing system. May not be deferred between 1 November and 31 March, whatever the weather forecast says."
+    },
+    {
+      "id": "P24",
+      "system": "Emergency Floor Lights",
+      "ref": "Rule 33-51-01",
+      "text": "Emergency floor lights. Single lights may be broken if no more than one light in any group of three is out and a warning label is fitted. The aircraft may keep flying for up to 3 days."
+    },
+    {
+      "id": "P25",
+      "system": "Emergency Floor Lights",
+      "ref": "Rule 33-51-02",
+      "text": "Emergency floor lights. May not be deferred if two lights next to each other are broken."
+    },
+    {
+      "id": "P26",
+      "system": "Fuel Gauges",
+      "ref": "Rule 28-41-01",
+      "text": "Fuel gauge for one tank. May be broken if the fuel in that tank is measured by hand before every flight and the amount is written down. The aircraft may keep flying for up to 10 days."
+    },
+    {
+      "id": "P27",
+      "system": "Fuel Gauges",
+      "ref": "Rule 28-41-02",
+      "text": "Fuel gauge. May not be deferred if the affected tank is the centre tank and that tank will be used during the flight."
+    },
+    {
+      "id": "P28",
+      "system": "Autopilot",
+      "ref": "Rule 22-11-01",
+      "text": "Autopilot. May be broken if the captain agrees the extra workload is acceptable. The aircraft may keep flying for up to 3 days."
+    },
+    {
+      "id": "P29",
+      "system": "Autopilot",
+      "ref": "Rule 22-11-02",
+      "text": "Autopilot. May not be deferred for any flight longer than 6 hours."
+    },
+    {
+      "id": "P30",
+      "system": "Cabin Pressure Control",
+      "ref": "Rule 21-31-03",
+      "text": "Cabin pressure controller. If the aircraft flies with this deferred, it must stay below 10,000 feet and maintenance control must approve the flight."
+    },
+    {
+      "id": "P31",
+      "system": "Deferral Rules",
+      "ref": "General 8.3",
+      "text": "Counting days. The day the fault is found counts as day zero. The countdown starts the next morning."
+    },
+    {
+      "id": "P32",
+      "system": "Deferral Rules",
+      "ref": "General 8.4",
+      "text": "Extending a deferral. The airworthiness manager may grant one extension of the same length as the original period. Category A items may not be extended for any reason."
+    },
+    {
+      "id": "P33",
+      "system": "Deferral Rules",
+      "ref": "General 8.5",
+      "text": "Warning labels. Every deferred fault must have a label the flight crew can see before the next flight. Without a label the deferral does not count."
+    },
+    {
+      "id": "P34",
+      "system": "Definitions",
+      "ref": "General 8.1",
+      "text": "Broken means a part has failed badly enough that it no longer does its job, or no longer works reliably within its approved limits."
+    },
+    {
+      "id": "P35",
+      "system": "Definitions",
+      "ref": "General 8.2",
+      "text": "Working means a part does its job and works reliably within its approved limits."
+    },
+    {
+      "id": "P36",
+      "system": "Backup Power Unit",
+      "ref": "Manual 49-11-07",
+      "text": "How to test the backup power unit fire bottle. Check the electrical connection and write down the resistance reading. Replace the cartridge if the reading is out of range."
+    }
+  ]
+}
