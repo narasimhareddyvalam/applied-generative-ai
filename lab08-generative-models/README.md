@@ -4,6 +4,8 @@ Models that create new content instead of only labelling it: a variational autoe
 how handwritten digits look and draws them again, and a web app that uses a large language model
 to plan trips.
 
+**Report:** [report.pdf](report.pdf), my full write-up for this lab with the approach, results and output screenshots.
+
 ## Problem 1: Variational autoencoder on MNIST
 
 [`problem1-vae-mnist/vae_mnist.py`](problem1-vae-mnist/vae_mnist.py)

@@ -4,6 +4,8 @@ Two problems about the difference between supervised and unsupervised learning: 
 comes with the right answers, a model learns from them; when it doesn't, the algorithm has to
 find the groups on its own.
 
+**Report:** [report.pdf](report.pdf), my full write-up for this lab with the approach, results and output screenshots.
+
 ## Problem 1: Iris classification (supervised)
 
 [`problem1-iris-classification/iris_classification.py`](problem1-iris-classification/iris_classification.py)

@@ -5,6 +5,8 @@ book. It told a maintenance controller that a broken landing gear sensor could w
 missed that it cannot if the backup gear system is also broken. The team wanted to switch to a
 bigger language model. This lab finds what actually went wrong.
 
+**Report:** [report.pdf](report.pdf), my full write-up for this lab with the approach, results and output screenshots.
+
 ## Problem 1: Where does the RAG pipeline fail?
 
 [`problem1-rag-retrieval/rag_retrieval_eval.py`](problem1-rag-retrieval/rag_retrieval_eval.py)

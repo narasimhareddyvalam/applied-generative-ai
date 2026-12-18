@@ -18,16 +18,19 @@ evaluation of where a retrieval-augmented generation (RAG) system goes wrong.
 applied-generative-ai/
 ├── lab03-classification-and-clustering/
 │   ├── README.md
+│   ├── report.pdf
 │   ├── requirements.txt
 │   ├── problem1-iris-classification/     iris_classification.py
 │   └── problem2-customer-segmentation/   customer_segmentation.py, data.csv, output.png
 ├── lab08-generative-models/
 │   ├── README.md
+│   ├── report.pdf
 │   ├── requirements.txt
 │   ├── problem1-vae-mnist/               vae_mnist.py, reconstructions.png
 │   └── problem2-ai-trip-planner/         README.md (links to the Wayfarer repo)
 └── lab10-rag-retrieval-evaluation/
     ├── README.md
+    ├── report.pdf
     ├── requirements.txt
     └── problem1-rag-retrieval/           rag_retrieval_eval.py, corpus.json, similarity_by_pair_type.png
 ```
